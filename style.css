@@ -1,0 +1,32 @@
+body {
+  margin: 0px;
+}
+
+header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #e2c7a1;
+  color: white;
+}
+
+.links-container a {
+  margin-right: 50px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.links-container a:hover {
+  color: #3e2c13;
+  font-weight: 800;
+}
+
+/* ///// main /// */
+
+/* .cover {
+  background-image: url("./cover.jpg");
+  height: 500px;
+  background-position: center;
+  background-size: cover;
+} */
