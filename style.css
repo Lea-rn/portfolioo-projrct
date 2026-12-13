@@ -69,20 +69,71 @@ header {
 
 /* ///// services */
 
-.services h1 {
+.services h1,
+.projects h1 {
   text-align: center;
 }
 
 .card-container {
-  border: solid 5px red;
   display: flex;
   flex-direction: row;
-  padding-bottom: 100px;
-  justify-content: center;
+  justify-content: space-around;
+  padding: 100px 0px;
 }
 
 .card {
-  border: solid 2px green;
   width: 25%;
-  margin: 0px 50px;
+  padding: 0px 20px;
+  box-shadow: 1px 1px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 1s;
+}
+
+.card:hover {
+  transform: scale(1.1, 1.1);
+}
+.card:hover .logo {
+  transform: rotate(360deg);
+  display: inline-block;
+}
+
+.logo {
+  font-size: 100px;
+  margin-left: 120px;
+  transition: 1s;
+}
+
+.card-details {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-details a {
+  text-decoration: none;
+}
+
+/* projects :: */
+
+.card-project-container {
+  display: flex;
+  flex-direction: row;
+  padding-bottom: 300px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  box-shadow: 1px 1px 10px;
+  border-radius: 10px;
+  width: 20%;
+  margin: 20px;
+  padding: 0px 10px;
+}
+
+img {
+  width: 100%;
+  border-radius: 10px;
 }
